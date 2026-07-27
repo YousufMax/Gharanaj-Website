@@ -1,0 +1,1431 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Optimization & Meta Tags -->
+    <title>GHRANAJ - ঘ্রাণাজ | বিশুদ্ধ খাবার, বিশ্বস্ত পরিবার</title>
+    <meta name="description" content="GHRANAJ (ঘ্রাণাজ) দিচ্ছে ১০০% খাঁটি, প্রাকৃতিক ঘ্রাণ ও সঠিক ওজনের প্রিমিয়াম গুঁড়া মসলা। মরিচ, হলুদ, ধনিয়া ও জিরার গুঁড়াসহ ফ্যামিলি স্পাইস কম্বো বক্স অর্ডার করুন অনলাইনে।">
+    <link rel="canonical" href="https://ghranaj.com">
+    
+    <!-- Open Graph / Facebook Meta -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="GHRANAJ (ঘ্রাণাজ) - বিশুদ্ধ খাবার, বিশ্বস্ত পরিবার">
+    <meta property="og:description" content="বাছাইকৃত কাঁচামাল, প্রাকৃতিক ঘ্রাণ ও ফুড গ্রেড জারে সংরক্ষিত সেরা গুঁড়া মসলা। সারা বাংলাদেশে ক্যাশ অন ডেলিভারি।">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&q=80&w=1200">
+    <meta property="og:url" content="https://ghranaj.com">
+    
+    <!-- Google Fonts Integration (Hind Siliguri for Bengali) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            red: '#8B0000',
+                            chili: '#B22222',
+                            gold: '#D4AF37',
+                            cream: '#FAF7F2',
+                            charcoal: '#1A1A1A',
+                            softGray: '#F4F1EA',
+                            amber: '#FFBF00'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Hind Siliguri', 'Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        body { font-family: 'Hind Siliguri', sans-serif; background-color: #FAF7F2; }
+        .glass-header { background: rgba(250, 247, 242, 0.92); backdrop-filter: blur(12px); }
+        .spice-card-shadow { box-shadow: 0 10px 30px -5px rgba(139, 0, 0, 0.05); }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #FAF7F2; }
+        ::-webkit-scrollbar-thumb { background: #8B0000; border-radius: 3px; }
+    </style>
+
+    <!-- Schema.org JSON-LD Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "GHRANAJ",
+      "url": "https://ghranaj.com",
+      "logo": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&q=80&w=300",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+8801604787430",
+        "contactType": "customer service",
+        "areaServed": "BD",
+        "availableLanguage": "Bengali"
+      }
+    }
+    </script>
+</head>
+<body class="text-brand-charcoal antialiased selection:bg-brand-gold selection:text-brand-charcoal">
+
+    <!-- Global API Engine Credentials Configuration -->
+    <script>
+        const APP_CONFIG = {
+            // Google Apps Script Deploy Web App URL
+            GOOGLE_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbwwyFmL4RNQd1DAYrnWOnFWYDA-gqle3R8aIkUgTpFAM4usyR5DderzmyySE9i_tAeM7A/exec",
+            // Note: In real production, token dispatch should be wrapped inside Google Apps Script or serverless proxy.
+            TELEGRAM_BOT_TOKEN: "YOUR_TELEGRAM_BOT_TOKEN",
+            TELEGRAM_CHAT_ID: "YOUR_TELEGRAM_CHAT_ID"
+        };
+    </script>
+
+    <!-- Header & Navigation Bar -->
+    <header id="main-header" class="fixed top-0 left-0 w-full z-40 transition-all duration-500 glass-header border-b border-stone-200/30 py-3 lg:py-4" data-header-state="expanded">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <!-- Brand Logo with Smooth Animation -->
+            <a href="#" onclick="navigateToRoute('/')" class="flex items-center gap-2 group">
+                <img src="https://cdn.jsdelivr.net/gh/YousufMax/Work-Image-Sarver@main/granaj%20logo.jpeg" alt="GHRANAJ Logo" class="h-10 sm:h-11 lg:h-12 w-auto transition-transform duration-300 group-hover:scale-105">
+                <span class="text-2xl sm:text-2.5xl lg:text-3xl font-extrabold tracking-tight text-brand-red flex items-center gap-1.5 transition-transform duration-300 group-hover:scale-105">
+                    <span class="hidden sm:inline">GHRANAJ</span>
+                </span>
+            </a>
+
+            <!-- Desktop Nav Links with Advanced Effects -->
+            <nav class="hidden lg:flex items-center gap-1 font-medium text-sm text-stone-700">
+                <a href="#" onclick="navigateToRoute('/')" class="nav-link-desktop px-4 py-2 rounded-lg transition-all duration-300 hover:text-brand-red hover:bg-brand-red/5 relative group">
+                    হোম
+                    <span class="absolute bottom-0 left-4 w-0 h-0.5 bg-brand-red transition-all duration-300 group-hover:w-4"></span>
+                </a>
+                <a href="#combo-section" onclick="handleNavScroll(event, 'combo-section')" class="nav-link-desktop px-4 py-2 rounded-lg transition-all duration-300 hover:text-brand-red hover:bg-brand-red/5 relative group">
+                    কম্বো বক্স
+                    <span class="absolute bottom-0 left-4 w-0 h-0.5 bg-brand-red transition-all duration-300 group-hover:w-20"></span>
+                </a>
+                <a href="#products-section" onclick="handleNavScroll(event, 'products-section')" class="nav-link-desktop px-4 py-2 rounded-lg transition-all duration-300 hover:text-brand-red hover:bg-brand-red/5 relative group">
+                    মসলাসমূহ
+                    <span class="absolute bottom-0 left-4 w-0 h-0.5 bg-brand-red transition-all duration-300 group-hover:w-16"></span>
+                </a>
+                <a href="#why-ghranaj" onclick="handleNavScroll(event, 'why-ghranaj')" class="nav-link-desktop px-4 py-2 rounded-lg transition-all duration-300 hover:text-brand-red hover:bg-brand-red/5 relative group">
+                    কেন ঘ্রাণাজ
+                    <span class="absolute bottom-0 left-4 w-0 h-0.5 bg-brand-red transition-all duration-300 group-hover:w-16"></span>
+                </a>
+                <a href="#faq" onclick="handleNavScroll(event, 'faq')" class="nav-link-desktop px-4 py-2 rounded-lg transition-all duration-300 hover:text-brand-red hover:bg-brand-red/5 relative group">
+                    প্রশ্নোত্তর
+                    <span class="absolute bottom-0 left-4 w-0 h-0.5 bg-brand-red transition-all duration-300 group-hover:w-12"></span>
+                </a>
+                <a href="https://wa.me/8801604787430" target="_blank" rel="noopener noreferrer" class="nav-link-desktop px-4 py-2 rounded-lg transition-all duration-300 hover:text-brand-red hover:bg-brand-red/5 relative group">
+                    যোগাযোগ
+                    <span class="absolute bottom-0 left-4 w-0 h-0.5 bg-brand-red transition-all duration-300 group-hover:w-12"></span>
+                </a>
+            </nav>
+
+            <!-- Header Action Controls -->
+            <div class="flex items-center gap-2 sm:gap-4">
+                <!-- Cart Button with Ripple Effect -->
+                <button onclick="toggleCartDrawer(true)" class="relative p-2.5 rounded-full transition-all duration-300 text-stone-800 hover:text-brand-red hover:bg-brand-red/10 active:scale-95" aria-label="View Shopping Cart" data-ripple>
+                    <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+                    <span id="header-cart-count" class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-brand-red text-white text-[11px] font-bold flex items-center justify-center border-2 border-white animate-pulse">0</span>
+                </button>
+
+                <!-- CTA Button - Hidden on small screens -->
+                <button onclick="handleHeaderOrderBtn()" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-brand-red text-white font-semibold text-xs uppercase tracking-wider hover:bg-brand-chili hover:shadow-lg transition-all duration-300 shadow-md active:scale-95 lg:px-6 lg:py-2.5">
+                    অর্ডার করুন <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </button>
+
+                <!-- Mobile Menu Hamburger -->
+                <button id="mobile-menu-open" class="lg:hidden p-2 text-stone-800 hover:text-brand-red transition-colors duration-300" aria-label="Open menu" aria-expanded="false">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer with Smooth Animation -->
+    <div id="mobile-menu" class="fixed inset-0 z-50 bg-gradient-to-b from-brand-charcoal to-black/95 backdrop-blur-xl hidden flex-col justify-start pt-20 items-center gap-6 text-xl font-medium text-white transition-all duration-300 overflow-y-auto" aria-label="Mobile navigation" role="navigation">
+        <button id="mobile-menu-close" class="absolute top-6 right-6 text-white hover:text-brand-gold transition-transform duration-300 hover:rotate-90" aria-label="Close menu">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+        </button>
+        
+        <nav class="flex flex-col gap-4 w-full px-8 text-center">
+            <a href="#" onclick="navigateToRoute('/'); headerManager.closeMobileMenu();" class="mobile-nav-link py-3 px-4 rounded-xl transition-all duration-300 hover:text-brand-gold hover:bg-brand-red/10">হোম</a>
+            <a href="#combo-section" onclick="handleNavScroll(event, 'combo-section'); headerManager.closeMobileMenu();" class="mobile-nav-link py-3 px-4 rounded-xl transition-all duration-300 hover:text-brand-gold hover:bg-brand-red/10">কম্বো বক্স</a>
+            <a href="#products-section" onclick="handleNavScroll(event, 'products-section'); headerManager.closeMobileMenu();" class="mobile-nav-link py-3 px-4 rounded-xl transition-all duration-300 hover:text-brand-gold hover:bg-brand-red/10">মসলাসমূহ</a>
+            <a href="#why-ghranaj" onclick="handleNavScroll(event, 'why-ghranaj'); headerManager.closeMobileMenu();" class="mobile-nav-link py-3 px-4 rounded-xl transition-all duration-300 hover:text-brand-gold hover:bg-brand-red/10">কেন ঘ্রাণাজ</a>
+            <a href="#faq" onclick="handleNavScroll(event, 'faq'); headerManager.closeMobileMenu();" class="mobile-nav-link py-3 px-4 rounded-xl transition-all duration-300 hover:text-brand-gold hover:bg-brand-red/10">প্রশ্নোত্তর</a>
+            <a href="https://wa.me/8801604787430" target="_blank" rel="noopener noreferrer" class="mobile-nav-link py-3 px-4 rounded-xl transition-all duration-300 hover:text-brand-gold hover:bg-brand-red/10">যোগাযোগ</a>
+        </nav>
+        
+        <div class="mt-auto mb-10 w-full px-8">
+            <button onclick="handleHeaderOrderBtn(); headerManager.closeMobileMenu();" class="w-full py-3 px-4 rounded-full bg-brand-red text-white font-semibold uppercase tracking-wider hover:bg-brand-chili transition-all duration-300">অর্ডার করুন</button>
+        </div>
+    </div>
+
+    <!-- Advanced Header & Mobile Menu JavaScript -->
+    <script>
+        const headerManager = {
+            header: null,
+            mobileMenu: null,
+            menuToggle: null,
+            menuClose: null,
+            lastScrollY: 0,
+            ticking: false,
+            
+            init() {
+                this.header = document.getElementById('main-header');
+                this.mobileMenu = document.getElementById('mobile-menu');
+                this.menuToggle = document.getElementById('mobile-menu-open');
+                this.menuClose = document.getElementById('mobile-menu-close');
+                
+                this.setupEventListeners();
+                this.setupScrollOptimization();
+                this.setupRippleEffect();
+            },
+            
+            setupEventListeners() {
+                this.menuToggle?.addEventListener('click', () => this.openMobileMenu());
+                this.menuClose?.addEventListener('click', () => this.closeMobileMenu());
+                this.mobileMenu?.addEventListener('click', (e) => {
+                    if (e.target === this.mobileMenu) this.closeMobileMenu();
+                });
+                document.addEventListener('keydown', (e) => {
+                    if (e.key === 'Escape' && !this.mobileMenu?.classList.contains('hidden')) {
+                        this.closeMobileMenu();
+                    }
+                });
+            },
+            
+            setupScrollOptimization() {
+                window.addEventListener('scroll', () => {
+                    this.lastScrollY = window.scrollY;
+                    if (!this.ticking) {
+                        requestAnimationFrame(() => this.updateHeaderOnScroll());
+                        this.ticking = true;
+                    }
+                });
+            },
+            
+            updateHeaderOnScroll() {
+                const scrolled = this.lastScrollY > 50;
+                const opacity = Math.min(this.lastScrollY / 100, 0.8);
+                
+                if (scrolled) {
+                    this.header?.classList.add('shadow-md', 'border-stone-300/50');
+                    this.header?.classList.remove('border-stone-200/30');
+                } else {
+                    this.header?.classList.remove('shadow-md', 'border-stone-300/50');
+                    this.header?.classList.add('border-stone-200/30');
+                }
+                
+                this.ticking = false;
+            },
+            
+            openMobileMenu() {
+                this.mobileMenu?.classList.remove('hidden');
+                this.mobileMenu?.classList.add('flex');
+                this.menuToggle?.setAttribute('aria-expanded', 'true');
+                document.body.style.overflow = 'hidden';
+                setTimeout(() => this.mobileMenu?.classList.add('opacity-100'), 10);
+            },
+            
+            closeMobileMenu() {
+                this.mobileMenu?.classList.remove('opacity-100');
+                this.mobileMenu?.classList.add('hidden');
+                this.menuToggle?.setAttribute('aria-expanded', 'false');
+                document.body.style.overflow = '';
+            },
+            
+            setupRippleEffect() {
+                document.querySelectorAll('[data-ripple]').forEach(btn => {
+                    btn.addEventListener('click', (e) => {
+                        const ripple = document.createElement('span');
+                        const rect = btn.getBoundingClientRect();
+                        const size = Math.max(rect.width, rect.height);
+                        const x = e.clientX - rect.left - size / 2;
+                        const y = e.clientY - rect.top - size / 2;
+                        
+                        ripple.style.cssText = `
+                            position: absolute;
+                            width: ${size}px;
+                            height: ${size}px;
+                            left: ${x}px;
+                            top: ${y}px;
+                            background: rgba(255,255,255,0.5);
+                            border-radius: 50%;
+                            animation: ripple-animation 0.6s ease-out;
+                        `;
+                        btn.appendChild(ripple);
+                        setTimeout(() => ripple.remove(), 600);
+                    });
+                });
+            }
+        };
+        
+        // Add ripple animation keyframes
+        if (!document.getElementById('ripple-style')) {
+            const style = document.createElement('style');
+            style.id = 'ripple-style';
+            style.textContent = `
+                @keyframes ripple-animation {
+                    to {
+                        transform: scale(4);
+                        opacity: 0;
+                    }
+                }
+                .glass-header {
+                    background: rgba(250, 247, 242, 0.95) !important;
+                }
+            `;
+            document.head.appendChild(style);
+        }
+        
+        // Initialize on DOM ready
+        document.addEventListener('DOMContentLoaded', () => headerManager.init());
+    </script>
+
+    <!-- MAIN SINGLE PAGE APPLICATION WRAPPER -->
+    <main id="app-viewport" class="pt-20">
+        <!-- Content Viewports Injected Dynamically (Home View or Product Details View) -->
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="bg-brand-charcoal text-stone-300 pt-16 pb-12 border-t border-stone-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-10 mb-12 text-sm">
+            <div class="space-y-4">
+                <div class="flex items-center gap-3">
+                    <img src="https://cdn.jsdelivr.net/gh/YousufMax/Work-Image-Sarver@main/granaj%20logo.jpeg" alt="GHRANAJ লোগো" class="w-16 h-16  object-cover shadow-sm border border-stone-700">
+                    <span class="text-2xl font-bold text-white tracking-wide flex items-center gap-1">
+                        <i data-lucide="flame" class="w-6 h-6 text-brand-gold fill-brand-gold"></i> GHRANAJ
+                    </span>
+                </div>
+                <p class="text-xs text-stone-400 font-light leading-relaxed">GHRANAJ — বিশুদ্ধ খাবার, বিশ্বস্ত পরিবার। আমাদের লক্ষ্য প্রতিটি পরিবারে শতভাগ খাঁটি ও প্রাকৃতিক সুবাসযুক্ত সেরা মানের গুঁড়া মসলা পৌঁছে দেওয়া।</p>
+            </div>
+            <div>
+                <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">দ্রুত লিংক</h4>
+                <div class="flex flex-col gap-2 text-xs text-stone-400">
+                    <a href="#" onclick="navigateToRoute('/')" class="hover:text-white transition-colors">হোম</a>
+                    <a href="#combo-section" onclick="handleNavScroll(event, 'combo-section')" class="hover:text-white transition-colors">ফ্যামিলি স্পাইস বক্স</a>
+                    <a href="#products-section" onclick="handleNavScroll(event, 'products-section')" class="hover:text-white transition-colors">সকল গুঁড়া মসলা</a>
+                    <a href="#why-ghranaj" onclick="handleNavScroll(event, 'why-ghranaj')" class="hover:text-white transition-colors">কোয়ালিটি ও প্যাকেজিং</a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">লিগ্যাল ও নীতি</h4>
+                <div class="flex flex-col gap-2 text-xs text-stone-400">
+                    <a href="#" class="hover:text-white transition-colors">প্রাইভেসি পলিসি</a>
+                    <a href="#" class="hover:text-white transition-colors">টার্মস অ্যান্ড কন্ডিশনস</a>
+                    <a href="#" class="hover:text-white transition-colors">শিপিং ও রিটার্ন পলিসি</a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">যোগাযোগের ঠিকানা</h4>
+                <div class="space-y-3 text-xs text-stone-400">
+                    <p class="flex gap-2 items-center"><i data-lucide="map-pin" class="w-4 h-4 text-brand-gold"></i> কাচারি রোড, আশুগঞ্জ, ব্রাহ্মণবাড়িয়া</p>
+                    <p class="flex gap-2 items-center"><i data-lucide="phone" class="w-4 h-4 text-brand-gold"></i> <a href="tel:01604787430" class="hover:text-white">01604787430</a></p>
+                    <p class="flex gap-2 items-center"><i data-lucide="mail" class="w-4 h-4 text-brand-gold"></i> info.ghranaj@gmail.com</p>
+                    <div class="flex gap-3 pt-2">
+                        <a href="https://www.facebook.com/theghranaj.official" target="_blank" class="p-2 rounded-full bg-stone-800 hover:bg-brand-red text-white transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-4 h-4 fill-current">
+                                <path d="M22 12.07C22 6.51 17.52 2 12 2S2 6.51 2 12.07c0 4.99 3.66 9.13 8.44 9.93v-7.03H7.9v-2.9h2.54V9.79c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.45h-1.25c-1.23 0-1.61.76-1.61 1.54v1.86h2.73l-.44 2.9h-2.29v7.03C18.34 21.19 22 17.06 22 12.07z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/theghranaj" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-full bg-stone-800 hover:bg-brand-red text-white text-xs font-medium transition-colors">
+                            Instagram
+                        </a>
+                        <a href="https://wa.me/8801604787430" target="_blank" class="p-2 rounded-full bg-stone-800 hover:bg-emerald-600 text-white transition-colors"><i data-lucide="message-circle" class="w-4 h-4"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-stone-800 pt-6 text-center text-xs text-stone-500">
+            &copy; 2026 GHRANAJ
+        </div>
+    </footer>
+
+    <!-- SLIDE-OUT CART DRAWER -->
+    <div id="cart-drawer-overlay" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden transition-opacity duration-300" onclick="toggleCartDrawer(false)"></div>
+    <div id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+        <div class="p-5 border-b border-stone-200 flex justify-between items-center bg-brand-softGray">
+            <h3 class="font-bold text-lg text-stone-900 flex items-center gap-2">
+                <i data-lucide="shopping-bag" class="w-5 h-5 text-brand-red"></i> শপিং কার্ট (<span id="cart-drawer-count">0</span>)
+            </h3>
+            <button onclick="toggleCartDrawer(false)" class="p-1 rounded-full text-stone-500 hover:bg-stone-200 transition-colors">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-4">
+            <!-- Dynamic Cart Items Injected Here -->
+        </div>
+
+        <div class="p-5 border-t border-stone-200 bg-brand-softGray space-y-3">
+            <div class="flex justify-between text-sm text-stone-600 font-medium">
+                <span>পণ্য সমূহের মূল্য:</span>
+                <span id="cart-subtotal" class="font-bold text-stone-900">৳0</span>
+            </div>
+            <p class="text-[11px] text-stone-500 font-light">* ডেলিভারি চার্জ চেকআউট ধাপে হিসাব করা হবে।</p>
+            <button onclick="proceedToCheckout()" id="cart-checkout-btn" disabled class="w-full py-3.5 rounded-xl bg-brand-red text-white font-bold text-sm tracking-wide shadow-md hover:bg-brand-chili disabled:bg-stone-300 disabled:cursor-not-allowed transition-all">
+                চেকআউট করুন
+            </button>
+        </div>
+    </div>
+
+    <!-- GLOBAL CHECKOUT MODAL OVERLAY -->
+    <div id="checkout-modal" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-md hidden items-center justify-center p-3 sm:p-4 overflow-y-auto">
+        <div class="bg-white w-full max-w-2xl rounded-2xl shadow-2xl overflow-hidden max-h-[92vh] flex flex-col transform scale-95 opacity-0 transition-all duration-300" id="checkout-modal-container">
+            <div class="p-5 bg-brand-red text-white flex justify-between items-center relative">
+                <div>
+                    <h3 class="text-lg sm:text-xl font-bold tracking-wide">অর্ডার কনফার্মেশন ও চেকআউট</h3>
+                    <p class="text-xs text-brand-gold/90 mt-0.5">অর্ডারটি সম্পন্ন করতে আপনার তথ্যগুলো সঠিকবাবে পূরণ করুন</p>
+                </div>
+                <button type="button" onclick="toggleCheckoutModal(false)" class="p-1.5 rounded-full bg-black/20 hover:bg-black/40 text-white transition-colors">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <form id="checkout-form" class="p-5 sm:p-6 space-y-5 overflow-y-auto flex-1 text-sm text-stone-800" novalidate>
+                
+                <!-- Selected Products Summary Box -->
+                <div class="p-4 bg-stone-50 border border-stone-200 rounded-xl space-y-2">
+                    <h4 class="font-bold text-xs uppercase tracking-wider text-stone-500 border-b border-stone-200 pb-2">অর্ডারের বিবরণ</h4>
+                    <div id="checkout-products-summary" class="divide-y divide-stone-200/60 max-h-36 overflow-y-auto pr-1">
+                        <!-- Dynamic items list -->
+                    </div>
+                </div>
+
+                <!-- Customer Info -->
+                <div class="space-y-4">
+                    <h4 class="font-bold text-sm text-brand-red flex items-center gap-1.5 border-b border-stone-200 pb-1">
+                        <i data-lucide="user" class="w-4 h-4"></i> গ্রাহকের তথ্য
+                    </h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-stone-600 mb-1">আপনার নাম *</label>
+                            <input type="text" id="cust-name" name="customerName" placeholder="যেমন: মো: রফিকুল ইসলাম" class="w-full bg-stone-50 border border-stone-300 rounded-lg px-3 py-2.5 focus:border-brand-red focus:outline-none transition-colors">
+                            <p class="error-msg text-xs text-red-600 mt-1 hidden"></p>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-stone-600 mb-1">মোবাইল নম্বর *</label>
+                            <input type="tel" id="cust-phone" name="phoneNumber" placeholder="যেমন: 017XXXXXXXX" class="w-full bg-stone-50 border border-stone-300 rounded-lg px-3 py-2.5 focus:border-brand-red focus:outline-none transition-colors">
+                            <p class="error-msg text-xs text-red-600 mt-1 hidden"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Address & Location Logic -->
+                <div class="space-y-4">
+                    <h4 class="font-bold text-sm text-brand-red flex items-center gap-1.5 border-b border-stone-200 pb-1">
+                        <i data-lucide="map-pin" class="w-4 h-4"></i> ডেলিভারি ঠিকানা ও চার্জ
+                    </h4>
+                    <div>
+                        <label class="block text-xs font-bold uppercase text-stone-600 mb-1">সম্পূর্ণ ঠিকানা *</label>
+                        <textarea id="cust-address" name="completeAddress" rows="2" placeholder="বাসা/হোল্ডিং নম্বর, রোড, এলাকা বিস্তারিত..." class="w-full bg-stone-50 border border-stone-300 rounded-lg px-3 py-2.5 focus:border-brand-red focus:outline-none transition-colors"></textarea>
+                        <p class="error-msg text-xs text-red-600 mt-1 hidden"></p>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-stone-600 mb-1">জেলা *</label>
+                            <input type="text" id="cust-district" name="district" placeholder="যেমন: ব্রাহ্মণবাড়িয়া" class="w-full bg-stone-50 border border-stone-300 rounded-lg px-3 py-2.5 focus:border-brand-red focus:outline-none transition-colors">
+                            <p class="error-msg text-xs text-red-600 mt-1 hidden"></p>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-stone-600 mb-1">উপজেলা / থানা *</label>
+                            <input type="text" id="cust-upazila" name="upazila" placeholder="যেমন: আশুগঞ্জ" class="w-full bg-stone-50 border border-stone-300 rounded-lg px-3 py-2.5 focus:border-brand-red focus:outline-none transition-colors">
+                            <p class="error-msg text-xs text-red-600 mt-1 hidden"></p>
+                        </div>
+                    </div>
+
+                    <!-- Location Selector Radio for Dynamic Delivery Charge -->
+                    <div>
+                        <label class="block text-xs font-bold uppercase text-stone-600 mb-2">ডেলিভারি এরিয়া সিলেক্ট করুন *</label>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <label class="flex items-center justify-between p-3 rounded-xl border border-stone-300 bg-stone-50 cursor-pointer hover:border-brand-red transition-all">
+                                <div class="flex items-center gap-2">
+                                    <input type="radio" name="deliveryLocation" value="Brahmanbaria" checked onchange="calculateOrderTotals()" class="accent-brand-red">
+                                    <span class="text-xs font-bold text-stone-800">ব্রাহ্মণবাড়িয়ার ভেতরে</span>
+                                </div>
+                                <span class="text-xs font-extrabold text-brand-red">৳70</span>
+                            </label>
+                            <label class="flex items-center justify-between p-3 rounded-xl border border-stone-300 bg-stone-50 cursor-pointer hover:border-brand-red transition-all">
+                                <div class="flex items-center gap-2">
+                                    <input type="radio" name="deliveryLocation" value="Outside" onchange="calculateOrderTotals()" class="accent-brand-red">
+                                    <span class="text-xs font-bold text-stone-800">ব্রাহ্মণবাড়িয়ার বাইরে (সারাদেশ)</span>
+                                </div>
+                                <span class="text-xs font-extrabold text-brand-red">৳130</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold uppercase text-stone-600 mb-1">ডেলিভারি নোট (ঐচ্ছিক)</label>
+                        <input type="text" id="cust-note" name="customerNote" placeholder="বিশেষ কোনো নির্দেশনা থাকলে লিখুন..." class="w-full bg-stone-50 border border-stone-300 rounded-lg px-3 py-2 focus:border-brand-red focus:outline-none transition-colors">
+                    </div>
+                </div>
+
+                <!-- Payment Rules & Financial Breakdown -->
+                <div class="p-4 bg-amber-50/80 border border-amber-200 rounded-xl space-y-3">
+                    <div class="flex gap-2.5 items-start">
+                        <i data-lucide="info" class="w-5 h-5 text-amber-700 flex-shrink-0 mt-0.5"></i>
+                        <div class="text-xs text-amber-900 font-light space-y-1">
+                            <p class="font-bold text-amber-950">পেমেন্ট পদ্ধতি: ক্যাশ অন ডেলিভারি (COD)</p>
+                            <p>পণ্য মূল্য ক্যাশ অন ডেলিভারিতে পরিশোধ করতে পারবেন। তবে ফেক অর্ডার রোধে ডেলিভারি চার্জ অগ্রিম প্রদান করতে হবে।</p>
+                        </div>
+                    </div>
+                    <div class="border-t border-amber-200/80 pt-2.5 text-xs space-y-1.5 font-medium">
+                        <div class="flex justify-between text-stone-700"><span>পণ্যের সাবটোটাল:</span> <span id="summary-subtotal">৳0</span></div>
+                        <div class="flex justify-between text-stone-700"><span>ডেলিভারি চার্জ:</span> <span id="summary-shipping">৳70</span></div>
+                        <div class="flex justify-between text-sm font-extrabold text-stone-900 pt-1 border-t border-stone-300"><span>সর্বমোট অর্ডার মূল্য:</span> <span id="summary-total" class="text-brand-red">৳0</span></div>
+                        <div class="flex justify-between text-xs font-bold text-emerald-800 pt-1"><span>অগ্রিম প্রদেয় (ডেলিভারি চার্জ):</span> <span id="summary-advance">৳70</span></div>
+                        <div class="flex justify-between text-xs font-bold text-stone-700"><span>ক্যাশ অন ডেলিভারিতে প্রদেয় (পণ্য মূল্য):</span> <span id="summary-cod">৳0</span></div>
+                    </div>
+                </div>
+
+                <!-- Submit Button Actions -->
+                <div class="flex items-center justify-end gap-3 pt-2">
+                    <button type="button" onclick="toggleCheckoutModal(false)" class="px-5 py-2.5 rounded-lg bg-stone-200 hover:bg-stone-300 text-stone-800 text-xs font-bold uppercase transition-colors">বাতিল</button>
+                    <button type="submit" id="submit-order-btn" class="px-7 py-3 rounded-xl bg-brand-red text-white text-xs font-bold uppercase tracking-wider hover:bg-brand-chili transition-all shadow-md flex items-center gap-2">
+                        <span id="btn-text">অর্ডার নিশ্চিত করুন</span>
+                        <div id="btn-spinner" class="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin hidden"></div>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- UI Toast Manager Container -->
+    <div id="toast-manager" class="fixed bottom-6 left-6 z-50 max-w-sm space-y-3 pointer-events-none"></div>
+
+    <!-- CENTRALIZED PRODUCT DATA ARCHITECTURE & SPA ENGINE -->
+    <script>
+        // Centralized Product Source of Truth
+        const PRODUCTS_DATABASE = [
+            {
+                id: "ghr-001",
+                slug: "morich-gura",
+                name: "মরিচ গুঁড়া",
+                price: 190,
+                regularPrice: 190,
+                discountAmount: 0,
+                weight: "200g",
+                category: "Single Spice",
+                featured: false,
+                stockStatus: "In Stock",
+                images: [
+                    "https://cdn.jsdelivr.net/gh/YousufMax/Work-Image-Sarver@main/Beige%20and%20Black%20Minimalist%20Size%20Chart%20Instagram%20Post.png",
+                    "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&q=80&w=600",
+                    "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&q=80&w=600"
+                ],
+                shortDescription: "বাছাইকৃত শুকনা মরিচ থেকে নিখুঁতভাবে প্রস্তুতকৃত প্রাকৃতিক ঝাঁজ ও সমৃদ্ধ রঙের খাঁটি মরিচ গুঁড়া।",
+                fullDescription: "GHRANAJ মরিচের গুঁড়া প্রস্তুত করা হয়েছে বাছাইকৃত শুকনা মরিচ থেকে। যত্নসহকারে পরিষ্কার, প্রসেসিং ও সূক্ষ্মভাবে গুঁড়া করার মাধ্যমে মরিচের প্রাকৃতিক ঝাঁজ, রং এবং স্বাদ বজায় রাখার চেষ্টা করা হয়েছে। মাংস, মাছ, সবজি, ডাল, ভর্তাসহ প্রতিদিনের রান্নায় এটি যোগ করে সমৃদ্ধ স্বাদ ও আকর্ষনীয় রঙের অভিজ্ঞতা পাওয়া যায়।",
+                highlights: [
+                    "বাছাইকৃত শুকনা মরিচ থেকে প্রস্তুত",
+                    "প্রাকৃতিক ঝাঁজ ও সমৃদ্ধ স্বাদ",
+                    "সূক্ষ্মভাবে গুঁড়া করা",
+                    "Food Grade PET Jar-এ প্যাক করা",
+                    "দৈনন্দিন ও বিশেষ রান্নার জন্য উপযোগী"
+                ],
+                storageInstructions: "শুষ্ক ও ঠান্ডা স্থানে সংরক্ষণ করুন। ব্যবহার শেষে ঢাকনা ভালোভাবে বন্ধ রাখুন এবং সরাসরি রোদ ও আর্দ্রতা থেকে দূরে রাখুন।",
+                relatedProducts: ["holud-gura", "dhoniya-gura", "jira-gura", "family-spice-box"]
+            },
+            {
+                id: "ghr-002",
+                slug: "holud-gura",
+                name: "হলুদের গুঁড়া",
+                price: 160,
+                regularPrice: 160,
+                discountAmount: 0,
+                weight: "200g",
+                category: "Single Spice",
+                featured: false,
+                stockStatus: "In Stock",
+                images: [
+                    "https://cdn.jsdelivr.net/gh/YousufMax/Work-Image-Sarver@main/M2-holud.png",
+                    "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&q=80&w=600",
+                    "https://images.unsplash.com/photo-1599940824399-b87987ceb72a?auto=format&fit=crop&q=80&w=600"
+                ],
+                shortDescription: "নির্বাচিত মানসম্মত শুকনা হলুদ থেকে প্রস্তুতকৃত প্রাকৃতিক রং ও ঘ্রাণযুক্ত খাঁটি হলুদের গুঁড়া।",
+                fullDescription: "GHRANAJ হলুদের গুঁড়া প্রস্তুত করা হয়েছে নির্বাচিত মানসম্মত শুকনা হলুদ থেকে। যত্নসহকারে প্রসেসিং ও সূক্ষ্মভাবে গুঁড়া করার মাধ্যমে এর প্রাকৃতিক রং, ঘ্রাণ এবং স্বাদ বজায় রাখার চেষ্টা করা হয়েছে। মাছ, মাংস, সবজি, ডালসহ প্রতিদিনের রান্নায় এটি খাবারে সুন্দর সোনালি রং ও সমৃদ্ধ স্বাদ যোগ করে।",
+                highlights: [
+                    "মানসম্মত শুকনা হলুদ থেকে প্রস্তুত",
+                    "প্রাকৃতিক রং ও ঘ্রাণ",
+                    "সূক্ষ্মভাবে গুঁড়া করা",
+                    "Food Grade PET Jar-এ প্যাক করা",
+                    "প্রতিদিনের রান্নার জন্য উপযোগী"
+                ],
+                storageInstructions: "শুষ্ক ও ঠান্ডা স্থানে সংরক্ষণ করুন। ব্যবহার শেষে ঢাকনা ভালোভাবে বন্ধ রাখুন এবং সরাসরি রোদ ও আর্দ্রতা থেকে দূরে রাখুন।",
+                relatedProducts: ["morich-gura", "dhoniya-gura", "jira-gura", "family-spice-box"]
+            },
+            {
+                id: "ghr-003",
+                slug: "dhoniya-gura",
+                name: "ধনিয়ার গুঁড়া",
+                price: 140,
+                regularPrice: 140,
+                discountAmount: 0,
+                weight: "200g",
+                category: "Single Spice",
+                featured: false,
+                stockStatus: "In Stock",
+                images: [
+                    "https://cdn.jsdelivr.net/gh/YousufMax/Work-Image-Sarver@main/M-Dhoniya.png",
+                    "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&q=80&w=600",
+                    "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&q=80&w=600"
+                ],
+                shortDescription: "বাছাইকৃত ধনিয়া বীজ থেকে প্রস্তুত প্রাকৃতিক সুবাস ও ভারসাম্যপূর্ণ স্বাদের সেরা ধনিয়া গুঁড়া।",
+                fullDescription: "GHRANAJ ধনিয়ার গুঁড়া প্রস্তুত করা হয়েছে বাছাইকৃত ধনিয়া বীজ থেকে। যত্নসহকারে প্রসেসিং ও সূক্ষ্মভাবে গুঁড়া করার মাধ্যমে এর প্রাকৃতিক সুবাস ও ভারসাম্যপূর্ণ স্বাদ বজায় রাখার চেষ্টা করা হয়েছে। মাছ, মাংস, সবজি, ডাল ও ভুনাসহ বিভিন্ন রান্নায় এটি খাবারের স্বাদ ও ঘ্রাণকে আরও সমৃদ্ধ করে।",
+                highlights: [
+                    "নির্বাচিত ধনিয়া বীজ থেকে প্রস্তুত",
+                    "প্রাকৃতিক সুবাস ও ভারসাম্যপূর্ণ স্বাদ",
+                    "সূক্ষ্মভাবে গুঁড়া করা",
+                    "Food Grade PET Jar-এ প্যাক করা",
+                    "প্রতিদিনের রান্নার জন্য উপযোগী"
+                ],
+                storageInstructions: "শুষ্ক ও ঠান্ডা স্থানে সংরক্ষণ করুন। ব্যবহার শেষে ঢাকনা ভালোভাবে বন্ধ রাখুন এবং সরাসরি রোদ ও আর্দ্রতা থেকে দূরে রাখুন।",
+                relatedProducts: ["morich-gura", "holud-gura", "jira-gura", "family-spice-box"]
+            },
+            {
+                id: "ghr-004",
+                slug: "jira-gura",
+                name: "জিরার গুঁড়া",
+                price: 400,
+                regularPrice: 400,
+                discountAmount: 0,
+                weight: "200g",
+                category: "Single Spice",
+                featured: false,
+                stockStatus: "In Stock",
+                images: [
+                    "https://cdn.jsdelivr.net/gh/YousufMax/Work-Image-Sarver@main/M2-jira.png",
+                    "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&q=80&w=600",
+                    "https://images.unsplash.com/photo-1608797178974-15b35a61d121?auto=format&fit=crop&q=80&w=600"
+                ],
+                shortDescription: "নির্বাচিত সুগন্ধি জিরা থেকে প্রসেসকৃত গভীর ঘ্রাণ ও অতুলনীয় স্বাদের প্রিমিয়াম জিরার গুঁড়া।",
+                fullDescription: "GHRANAJ জিরার গুঁড়া প্রস্তুত করা হয়েছে নির্বাচিত সুগন্ধি জিরা থেকে। যত্নসহকারে প্রসেসিং ও সূক্ষ্মভাবে গুঁড়া করার মাধ্যমে এর প্রাকৃতিক ঘ্রাণ, গভীর স্বাদ এবং সমৃদ্ধ ফ্লেভার বজায় রাখার চেষ্টা করা হয়েছে। বিরিয়ানি, কাবাব, মাংস, খিচুড়ি, সবজি, ডালসহ বিভিন্ন রান্নায় এটি খাবারের স্বাদকে আরও সমৃদ্ধ করে।",
+                highlights: [
+                    "নির্বাচিত সুগন্ধি জিরা থেকে প্রস্তুত",
+                    "প্রাকৃতিক ঘ্রাণ ও গভীর স্বাদ",
+                    "সূক্ষ্মভাবে গুঁড়া করা",
+                    "Food Grade PET Jar-এ প্যাক করা",
+                    "দৈনন্দিন ও বিশেষ রান্নার জন্য উপযোগী"
+                ],
+                storageInstructions: "শুষ্ক ও ঠান্ডা স্থানে সংরক্ষণ করুন। ব্যবহার শেষে ঢাকনা ভালোভাবে বন্ধ রাখুন এবং সরাসরি রোদ ও আর্দ্রতা থেকে দূরে রাখুন।",
+                relatedProducts: ["morich-gura", "holud-gura", "dhoniya-gura", "family-spice-box"]
+            },
+            {
+                id: "ghr-005",
+                slug: "family-spice-box",
+                name: "GHRANAJ Family Spice Box",
+                price: 790,
+                regularPrice: 890,
+                discountAmount: 100,
+                weight: "800g (200g × 4)",
+                category: "Combo Box",
+                featured: true,
+                stockStatus: "In Stock",
+                images: [
+                    "https://cdn.jsdelivr.net/gh/YousufMax/Work-Image-Sarver@main/M-Combo.png",
+                    "https://cdn.jsdelivr.net/gh/YousufMax/Work-Image-Sarver@main/M2-holud.png",
+                    "https://cdn.jsdelivr.net/gh/YousufMax/Work-Image-Sarver@main/M-Dhoniya.png",
+                    "https://cdn.jsdelivr.net/gh/YousufMax/Work-Image-Sarver@main/M2-jira.png",
+                    "https://cdn.jsdelivr.net/gh/YousufMax/Work-Image-Sarver@main/Beige%20and%20Black%20Minimalist%20Size%20Chart%20Instagram%20Post.png"
+                ],
+                shortDescription: "প্রতিদিনের প্রয়োজনীয় ৪টি অত্যাবশ্যকীয় মসলা (মরিচ, হলুদ, ধনিয়া ও জিরা) একটি আকর্ষণীয় অফার কম্বো বক্সে।",
+                fullDescription: "GHRANAJ ফ্যামিলি স্পাইস বক্স হলো আপনার রান্নাঘরের জন্য ৪টি আবশ্যিক মসলার একটি দুর্দান্ত সাশ্রয়ী প্যাকেজ। এতে থাকছে ২০০ গ্রাম করে মরিচ গুঁড়া, হলুদ গুঁড়া, ধনিয়া গুঁড়া এবং জিরার গুঁড়া। পৃথকভাবে ক্রয়ের চেয়ে এই বিশেষ কম্বো বক্সে আপনি পাচ্ছেন সরাসরি ১০০ টাকা ছাড়!",
+                highlights: [
+                    " ১ টি বাক্সে ৪টি অত্যাবশ্যকীয় প্রিমিয়াম মসলা",
+                    "প্রতিটি জার ২০০ গ্রাম (মোট ৮০০ গ্রাম)",
+                    "রেগুলার মূল্য ৮৯০ টাকার বদলে বিশেষ অফার ৭৯০ টাকা",
+                    "সরাসরি ১০০ টাকা নিশ্চিত সাশ্রয়",
+                    "Food Grade PET Jar ও আকর্ষনীয় কম্বো প্যাকেজিং"
+                ],
+                storageInstructions: "শুষ্ক ও ঠান্ডা স্থানে সংরক্ষণ করুন। প্রতিটি জারের ঢাকনা ব্যবহার শেষে ভালোভাবে আটকে রাখুন।",
+                relatedProducts: ["morich-gura", "holud-gura", "dhoniya-gura", "jira-gura"]
+            }
+        ];
+
+        // Global State Mechanics (Local Cart Management)
+        let shoppingCart = JSON.parse(localStorage.getItem('ghranaj_cart')) || [];
+
+        function saveCartToStorage() {
+            localStorage.setItem('ghranaj_cart', JSON.stringify(shoppingCart));
+            updateCartUI();
+        }
+
+        function addToCart(productId, quantity = 1, showToast = true) {
+            const product = PRODUCTS_DATABASE.find(p => p.id === productId || p.slug === productId);
+            if (!product) return;
+
+            const existingIndex = shoppingCart.findIndex(item => item.id === product.id);
+            if (existingIndex > -1) {
+                shoppingCart[existingIndex].quantity += quantity;
+            } else {
+                shoppingCart.push({
+                    id: product.id,
+                    slug: product.slug,
+                    name: product.name,
+                    price: product.price,
+                    weight: product.weight,
+                    image: product.images[0],
+                    quantity: quantity
+                });
+            }
+
+            saveCartToStorage();
+            if (showToast) {
+                showToastNotification(`"${product.name}" আপনার কার্টে যোগ হয়েছে।`, "success");
+            }
+        }
+
+        function updateCartQuantity(productId, delta) {
+            const item = shoppingCart.find(i => i.id === productId);
+            if (!item) return;
+
+            item.quantity += delta;
+            if (item.quantity <= 0) {
+                shoppingCart = shoppingCart.filter(i => i.id !== productId);
+            }
+            saveCartToStorage();
+        }
+
+        function removeFromCart(productId) {
+            shoppingCart = shoppingCart.filter(i => i.id !== productId);
+            saveCartToStorage();
+            showToastNotification("পণ্যটি কার্ট থেকে মুছে ফেলা হয়েছে।", "info");
+        }
+
+        function clearCart() {
+            shoppingCart = [];
+            saveCartToStorage();
+        }
+
+        function updateCartUI() {
+            const totalCount = shoppingCart.reduce((sum, item) => sum + item.quantity, 0);
+            const subtotal = shoppingCart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+
+            document.getElementById('header-cart-count').textContent = totalCount;
+            document.getElementById('cart-drawer-count').textContent = totalCount;
+            document.getElementById('cart-subtotal').textContent = `৳${subtotal}`;
+            document.getElementById('cart-checkout-btn').disabled = shoppingCart.length === 0;
+
+            const container = document.getElementById('cart-items-container');
+            if (shoppingCart.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-12 space-y-3 text-stone-400">
+                        <i data-lucide="shopping-bag" class="w-12 h-12 mx-auto stroke-1"></i>
+                        <p class="text-sm font-medium">আপনার কার্টটি একদম খালি!</p>
+                    </div>
+                `;
+            } else {
+                container.innerHTML = shoppingCart.map(item => `
+                    <div class="flex items-center gap-3 p-3 bg-stone-50 rounded-xl border border-stone-200">
+                        <img src="${item.image}" alt="${item.name}" class="w-16 h-16 object-cover rounded-lg border border-stone-200">
+                        <div class="flex-1 space-y-1">
+                            <h4 class="font-bold text-xs text-stone-900 leading-tight">${item.name}</h4>
+                            <p class="text-[11px] text-stone-500">${item.weight} | ৳${item.price}</p>
+                            <div class="flex items-center gap-2 pt-1">
+                                <button onclick="updateCartQuantity('${item.id}', -1)" class="w-6 h-6 rounded bg-stone-200 hover:bg-stone-300 font-bold text-xs">-</button>
+                                <span class="text-xs font-bold text-stone-800 w-4 text-center">${item.quantity}</span>
+                                <button onclick="updateCartQuantity('${item.id}', 1)" class="w-6 h-6 rounded bg-stone-200 hover:bg-stone-300 font-bold text-xs">+</button>
+                            </div>
+                        </div>
+                        <div class="text-right space-y-2">
+                            <p class="font-bold text-xs text-brand-red">৳${item.price * item.quantity}</p>
+                            <button onclick="removeFromCart('${item.id}')" class="text-stone-400 hover:text-red-600 transition-colors">
+                                <i data-lucide="trash-2" class="w-4 h-4"></i>
+                            </button>
+                        </div>
+                    </div>
+                `).join('');
+            }
+            lucide.createIcons();
+        }
+
+        function toggleCartDrawer(open) {
+            const drawer = document.getElementById('cart-drawer');
+            const overlay = document.getElementById('cart-drawer-overlay');
+            if (open) {
+                overlay.classList.remove('hidden');
+                drawer.classList.remove('translate-x-full');
+            } else {
+                drawer.classList.add('translate-x-full');
+                overlay.classList.add('hidden');
+            }
+        }
+
+        // CLIENT-SIDE ROUTER ARCHITECTURE
+        function navigateToRoute(path) {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            const viewport = document.getElementById('app-viewport');
+            
+            if (path === '/' || path === '') {
+                renderHomeLandingView(viewport);
+            } else if (path.startsWith('/products/')) {
+                const slug = path.replace('/products/', '');
+                renderProductDetailsView(viewport, slug);
+            } else {
+                renderHomeLandingView(viewport);
+            }
+        }
+
+        // ROUTE VIEW 1: MAIN HOME LANDING PAGE
+        function renderHomeLandingView(container) {
+            const comboProduct = PRODUCTS_DATABASE.find(p => p.slug === 'family-spice-box');
+            const singleSpices = PRODUCTS_DATABASE.filter(p => !p.featured);
+
+            container.innerHTML = `
+                <!-- Hero Section -->
+                <section class="relative bg-gradient-to-br from-brand-cream via-stone-100 to-amber-50/40 py-16 sm:py-24 border-b border-stone-200/60 overflow-hidden">
+                    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-red/10 border border-brand-red/20 text-brand-red text-xs font-bold uppercase tracking-wider mx-auto lg:mx-0">
+                                <i data-lucide="shield-check" class="w-4 h-4 text-brand-gold"></i> ১০০% প্রিমিয়াম ও প্রাকৃতিক গুঁড়া মসলা
+                            </div>
+                            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-stone-900 leading-tight tracking-tight">
+                                GHRANAJ — <span class="text-brand-red">বিশুদ্ধ খাবার</span>,<br>বিশ্বস্ত পরিবার।
+                            </h1>
+                            <p class="text-stone-600 text-base sm:text-lg max-w-xl mx-auto lg:mx-0 font-light leading-relaxed">
+                                বাছাইকৃত সেরা কাঁচামাল থেকে প্রস্তুতকৃ্ত প্রাকৃতিক ঘ্রাণ ও আসল স্বাদের খাঁটি মসলা। ফুড গ্রেড জারে সংরক্ষিত সঠিক ওজনের প্রিমিয়াম রান্নার অভিজ্ঞতা।
+                            </p>
+                            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                                <button onclick="handleNavScroll(null, 'combo-section')" class="w-full sm:w-auto px-8 py-4 rounded-full bg-brand-red text-white font-bold text-sm uppercase tracking-wider shadow-lg hover:bg-brand-chili transition-all active:scale-95">
+                                    এখনই অর্ডার করুন <i data-lucide="arrow-right" class="inline w-4 h-4 ml-1"></i>
+                                </button>
+                                <button onclick="handleNavScroll(null, 'products-section')" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white text-stone-800 font-bold text-sm border border-stone-300 hover:bg-stone-50 transition-colors shadow-sm">
+                                    মসলাসমূহ দেখুন
+                                </button>
+                            </div>
+                        </div>
+                        <div class="lg:col-span-5 relative flex justify-center items-center">
+                            <div class="absolute w-72 h-72 sm:w-96 sm:h-96 rounded-full bg-brand-gold/20 blur-3xl"></div>
+                            <img src="${comboProduct.images[0]}" alt="GHRANAJ Spices" class="relative z-10 w-80 h-80 sm:w-96 sm:h-96 object-cover rounded-3xl shadow-2xl border-4 border-white transform hover:rotate-1 transition-transform duration-500">
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Brand Core Highlights -->
+                <section class="py-12 bg-white border-b border-stone-200/60">
+                    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                        <div class="p-4 space-y-2">
+                            <div class="w-10 h-10 rounded-full bg-brand-red/10 text-brand-red flex items-center justify-center mx-auto"><i data-lucide="leaf" class="w-5 h-5"></i></div>
+                            <h4 class="font-bold text-sm text-stone-900">বাছাইকৃত কাঁচামাল</h4>
+                            <p class="text-xs text-stone-500 font-light">সেরা শুকনা মসলা থেকে প্রসেসকৃত</p>
+                        </div>
+                        <div class="p-4 space-y-2">
+                            <div class="w-10 h-10 rounded-full bg-brand-red/10 text-brand-red flex items-center justify-center mx-auto"><i data-lucide="sparkles" class="w-5 h-5"></i></div>
+                            <h4 class="font-bold text-sm text-stone-900">প্রাকৃতিক ঘ্রাণ ও স্বাদ</h4>
+                            <p class="text-xs text-stone-500 font-light">কোনো কৃত্রিম রং বা ঘ্রাণমুক্ত</p>
+                        </div>
+                        <div class="p-4 space-y-2">
+                            <div class="w-10 h-10 rounded-full bg-brand-red/10 text-brand-red flex items-center justify-center mx-auto"><i data-lucide="package-check" class="w-5 h-5"></i></div>
+                            <h4 class="font-bold text-sm text-stone-900">Food Grade PET Jar</h4>
+                            <p class="text-xs text-stone-500 font-light">গুণমান বজায় রাখার উপযোগী জার</p>
+                        </div>
+                        <div class="p-4 space-y-2">
+                            <div class="w-10 h-10 rounded-full bg-brand-red/10 text-brand-red flex items-center justify-center mx-auto"><i data-lucide="scale" class="w-5 h-5"></i></div>
+                            <h4 class="font-bold text-sm text-stone-900">সঠিক ওজন</h4>
+                            <p class="text-xs text-stone-500 font-light">প্রতিটি জার নির্দিষ্ট ওজনে প্যাকড</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Featured Combo Box Section -->
+                <section id="combo-section" class="py-20 bg-brand-cream relative">
+                    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div class="text-center space-y-3 max-w-3xl mx-auto mb-12">
+                            <span class="px-3 py-1 rounded-full bg-brand-red text-white text-xs font-bold uppercase tracking-wider">প্রধান আকর্ষন</span>
+                            <h2 class="text-3xl sm:text-4xl font-extrabold text-stone-900">GHRANAJ Family Spice Box</h2>
+                            <p class="text-stone-600 text-sm font-light">রান্নাঘরের ৪টি প্রয়োজনীয় মসলা এক সাথে একটি বিশেষ সাশ্রয়ী প্যাকেজে!</p>
+                        </div>
+
+                        <div class="bg-white rounded-3xl border-2 border-brand-gold/40 shadow-xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center p-6 sm:p-10">
+                            <div class="lg:col-span-6 relative">
+                                <span class="absolute top-4 left-4 z-20 px-4 py-1.5 rounded-full bg-brand-red text-white font-extrabold text-xs shadow-md">
+                                    ৳১০০ টাকা সাশ্রয়!
+                                </span>
+                                <img src="${comboProduct.images[0]}" alt="${comboProduct.name}" class="w-full h-80 sm:h-96 object-cover rounded-2xl cursor-pointer" onclick="navigateToRoute('/products/${comboProduct.slug}')">
+                            </div>
+                            <div class="lg:col-span-6 space-y-6">
+                                <div class="space-y-2">
+                                    <h3 class="text-2xl sm:text-3xl font-extrabold text-stone-900 hover:text-brand-red transition-colors cursor-pointer" onclick="navigateToRoute('/products/${comboProduct.slug}')">${comboProduct.name}</h3>
+                                    <p class="text-stone-600 text-sm font-light leading-relaxed">${comboProduct.shortDescription}</p>
+                                </div>
+
+                                <div class="bg-stone-50 p-4 rounded-2xl border border-stone-200 space-y-2">
+                                    <p class="font-bold text-xs text-stone-800 uppercase tracking-wider">প্যাকেজের অন্তর্ভুক্ত মসলা সমূহ (২০০ গ্রাম প্রতিটি):</p>
+                                    <ul class="grid grid-cols-2 gap-2 text-xs text-stone-700 font-medium">
+                                        <li class="flex items-center gap-1.5"><i data-lucide="check-circle" class="w-4 h-4 text-brand-red"></i> মরিচ গুঁড়া (200g)</li>
+                                        <li class="flex items-center gap-1.5"><i data-lucide="check-circle" class="w-4 h-4 text-brand-red"></i> হলুদের গুঁড়া (200g)</li>
+                                        <li class="flex items-center gap-1.5"><i data-lucide="check-circle" class="w-4 h-4 text-brand-red"></i> ধনিয়ার গুঁড়া (200g)</li>
+                                        <li class="flex items-center gap-1.5"><i data-lucide="check-circle" class="w-4 h-4 text-brand-red"></i> জিরার গুঁড়া (200g)</li>
+                                    </ul>
+                                </div>
+
+                                <div class="flex items-baseline gap-4">
+                                    <span class="text-3xl font-extrabold text-brand-red">৳${comboProduct.price}</span>
+                                    <span class="text-lg text-stone-400 line-through">৳${comboProduct.regularPrice}</span>
+                                    <span class="text-xs font-bold text-emerald-700 bg-emerald-100 px-2.5 py-1 rounded-full">৳${comboProduct.discountAmount} সাশ্রয়</span>
+                                </div>
+
+                                <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                                    <button onclick="addToCart('${comboProduct.id}')" class="flex-1 py-3.5 px-6 rounded-xl bg-stone-900 hover:bg-stone-800 text-white font-bold text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2">
+                                        <i data-lucide="shopping-bag" class="w-4 h-4"></i> কার্টে যোগ করুন
+                                    </button>
+                                    <button onclick="executeBuyNow('${comboProduct.id}')" class="flex-1 py-3.5 px-6 rounded-xl bg-brand-red hover:bg-brand-chili text-white font-bold text-xs uppercase tracking-wider shadow-md transition-all flex items-center justify-center gap-2">
+                                        এখনই কিনুন <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Individual Products Catalog Grid -->
+                <section id="products-section" class="py-20 bg-white border-t border-stone-200/60">
+                    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div class="text-center space-y-3 max-w-3xl mx-auto mb-14">
+                            <h2 class="text-3xl sm:text-4xl font-extrabold text-stone-900">ইন্ডিভিজুয়াল মসলা সমূহ</h2>
+                            <p class="text-stone-600 text-sm font-light">প্রতিটি মসলা ২০০ গ্রাম ফুড গ্রেড পেট জারে সংরক্ষিত।</p>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                            ${singleSpices.map(product => `
+                                <div class="bg-stone-50 rounded-2xl overflow-hidden border border-stone-200 flex flex-col justify-between hover:shadow-lg transition-all group">
+                                    <div class="relative overflow-hidden aspect-square bg-stone-200 cursor-pointer" onclick="navigateToRoute('/products/${product.slug}')">
+                                        <img src="${product.images[0]}" alt="${product.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/90 text-stone-800 text-[11px] font-bold shadow-sm">
+                                            ${product.weight}
+                                        </span>
+                                    </div>
+                                    <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+                                        <div class="space-y-2">
+                                            <h3 class="text-lg font-bold text-stone-900 hover:text-brand-red transition-colors cursor-pointer" onclick="navigateToRoute('/products/${product.slug}')">${product.name}</h3>
+                                            <p class="text-xs text-stone-500 font-light line-clamp-2 leading-relaxed">${product.shortDescription}</p>
+                                        </div>
+                                        <div class="space-y-3 pt-2 border-t border-stone-200/80">
+                                            <div class="flex items-center justify-between">
+                                                <span class="text-lg font-extrabold text-brand-red">৳${product.price}</span>
+                                                <button onclick="navigateToRoute('/products/${product.slug}')" class="text-xs font-bold text-stone-600 hover:text-brand-red transition-colors">ডিটেইলস →</button>
+                                            </div>
+                                            <div class="grid grid-cols-2 gap-2">
+                                                <button onclick="addToCart('${product.id}')" class="py-2.5 rounded-lg bg-stone-200 hover:bg-stone-300 text-stone-800 text-xs font-bold transition-colors">কার্ট</button>
+                                                <button onclick="executeBuyNow('${product.id}')" class="py-2.5 rounded-lg bg-brand-red hover:bg-brand-chili text-white text-xs font-bold shadow-sm transition-colors">অর্ডার</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Why Choose GHRANAJ Section -->
+                <section id="why-ghranaj" class="py-20 bg-brand-softGray border-t border-stone-200/60">
+                    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div class="text-center space-y-3 max-w-3xl mx-auto mb-14">
+                            <h2 class="text-3xl sm:text-4xl font-extrabold text-stone-900">কেন GHRANAJ নির্বাচন করবেন?</h2>
+                            <p class="text-stone-600 text-sm font-light">স্বাদ ও স্বাস্থ্য সুরক্ষায় আমরা আপসহীন।</p>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                            <div class="bg-white p-8 rounded-2xl shadow-sm border border-stone-200 space-y-3">
+                                <div class="w-12 h-12 rounded-xl bg-brand-red/10 text-brand-red flex items-center justify-center font-bold text-xl">🌿</div>
+                                <h3 class="text-lg font-bold text-stone-900">খাঁটি মসলা</h3>
+                                <p class="text-xs text-stone-500 leading-relaxed font-light">সম্পূর্ণ বাছাইকৃত শুকনা কাঁচামাল থেকে বৈজ্ঞানিক প্রক্রিয়ায় তৈরি।</p>
+                            </div>
+                            <div class="bg-white p-8 rounded-2xl shadow-sm border border-stone-200 space-y-3">
+                                <div class="w-12 h-12 rounded-xl bg-brand-red/10 text-brand-red flex items-center justify-center font-bold text-xl">📦</div>
+                                <h3 class="text-lg font-bold text-stone-900">Food Grade PET Jar</h3>
+                                <p class="text-xs text-stone-500 leading-relaxed font-light">মসলার সুবাস ও মান দীর্ঘদিন অক্ষুণ্ণ রাখতে প্রিমিয়াম জার প্যাকেজিং।</p>
+                            </div>
+                            <div class="bg-white p-8 rounded-2xl shadow-sm border border-stone-200 space-y-3">
+                                <div class="w-12 h-12 rounded-xl bg-brand-red/10 text-brand-red flex items-center justify-center font-bold text-xl">❤️</div>
+                                <h3 class="text-lg font-bold text-stone-900">Customer First</h3>
+                                <p class="text-xs text-stone-500 leading-relaxed font-light">গ্রাহকের পূর্ণ সন্তুষ্টি ও আস্থাই আমাদের ব্যবসার মূল ভিত্তি।</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- FAQ Accordion -->
+                <section id="faq" class="py-20 bg-white border-t border-stone-200/60">
+                    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+                        <div class="text-center space-y-3 mb-12">
+                            <h2 class="text-3xl font-extrabold text-stone-900">সাধারণ জিজ্ঞাসা (FAQ)</h2>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="border border-stone-200 rounded-xl overflow-hidden bg-stone-50">
+                                <button onclick="toggleFaqAccordion(this)" class="w-full px-6 py-4 text-left font-bold text-sm text-stone-800 flex justify-between items-center">
+                                    <span>GHRANAJ মসলাগুলোর ওজন কত?</span>
+                                    <i data-lucide="chevron-down" class="w-5 h-5 transition-transform"></i>
+                                </button>
+                                <div class="faq-content hidden px-6 py-4 border-t border-stone-200/60 text-xs text-stone-600 font-light leading-relaxed bg-white">
+                                    প্রতিটি সিঙ্গেল মসলার জারের নেট ওজন ২০০ গ্রাম। এবং ফ্যামিলি স্পাইস বক্স কম্বোতে ২০০ গ্রাম করে মোট ৪টি জার (৮০০ গ্রাম) থাকে।
+                                </div>
+                            </div>
+                            <div class="border border-stone-200 rounded-xl overflow-hidden bg-stone-50">
+                                <button onclick="toggleFaqAccordion(this)" class="w-full px-6 py-4 text-left font-bold text-sm text-stone-800 flex justify-between items-center">
+                                    <span>ডেলিভারি চার্জ কত এবং কিভাবে পরিশোধ করবো?</span>
+                                    <i data-lucide="chevron-down" class="w-5 h-5 transition-transform"></i>
+                                </button>
+                                <div class="faq-content hidden px-6 py-4 border-t border-stone-200/60 text-xs text-stone-600 font-light leading-relaxed bg-white">
+                                    ব্রাহ্মণবাড়িয়া জেলার ভেতরে ডেলিভারি চার্জ ৳৭০ এবং ব্রাহ্মণবাড়িয়ার বাইরে সারা বাংলাদেশে ৳১৩০। পণ্যের মূল মূল্য ক্যাশ অন ডেলিভারিতে দিতে পারবেন, তবে অর্ডার কনফার্ম করতে ডেলিভারি চার্জ অগ্রিম প্রদান করতে হবে।
+                                </div>
+                            </div>
+                            <div class="border border-stone-200 rounded-xl overflow-hidden bg-stone-50">
+                                <button onclick="toggleFaqAccordion(this)" class="w-full px-6 py-4 text-left font-bold text-sm text-stone-800 flex justify-between items-center">
+                                    <span>অর্ডার করার কতদিনের মধ্যে ডেলিভারি পাবো?</span>
+                                    <i data-lucide="chevron-down" class="w-5 h-5 transition-transform"></i>
+                                </button>
+                                <div class="faq-content hidden px-6 py-4 border-t border-stone-200/60 text-xs text-stone-600 font-light leading-relaxed bg-white">
+                                    সাধারণত অর্ডার কনফার্মেশনের ২৪ থেকে ৪৮ ঘণ্টার মধ্যে প্রোডাক্ট কুরিয়ারে হ্যান্ডওভার করা হয়।
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            `;
+            lucide.createIcons();
+        }
+
+        // ROUTE VIEW 2: INDIVIDUAL PRODUCT DETAILS PAGE
+        function renderProductDetailsView(container, slug) {
+            const product = PRODUCTS_DATABASE.find(p => p.slug === slug);
+            if (!product) {
+                renderHomeLandingView(container);
+                return;
+            }
+
+            // Recommendation Logic (Exclude Current Product)
+            const recommendedProducts = PRODUCTS_DATABASE.filter(p => product.relatedProducts.includes(p.slug));
+
+            container.innerHTML = `
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-14">
+                    <!-- Breadcrumb -->
+                    <nav class="flex text-xs text-stone-500 gap-2 font-medium">
+                        <a href="#" onclick="navigateToRoute('/')" class="hover:text-brand-red">হোম</a>
+                        <span>/</span>
+                        <a href="#" onclick="navigateToRoute('/')" class="hover:text-brand-red">মসলাসমূহ</a>
+                        <span>/</span>
+                        <span class="text-stone-900 font-bold">${product.name}</span>
+                    </nav>
+
+                    <!-- Product Main Section -->
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                        <!-- Image Gallery Component -->
+                        <div class="lg:col-span-6 space-y-4">
+                            <div class="aspect-square bg-stone-100 rounded-2xl overflow-hidden border border-stone-200 relative group">
+                                <img id="p-main-img" src="${product.images[0]}" alt="${product.name}" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105 cursor-zoom-in">
+                            </div>
+                            <div class="grid grid-cols-4 gap-3">
+                                ${product.images.map((img, idx) => `
+                                    <button onclick="changeDetailMainImage('${img}')" class="aspect-square rounded-xl overflow-hidden border-2 border-stone-200 hover:border-brand-red transition-all">
+                                        <img src="${img}" class="w-full h-full object-cover">
+                                    </button>
+                                `).join('')}
+                            </div>
+                        </div>
+
+                        <!-- Product Meta Data Panel -->
+                        <div class="lg:col-span-6 space-y-6">
+                            <div class="space-y-2">
+                                <span class="px-3 py-1 rounded-full bg-brand-red/10 text-brand-red font-bold text-xs">
+                                    ${product.weight} Food Grade Jar
+                                </span>
+                                <h1 class="text-3xl sm:text-4xl font-extrabold text-stone-900">${product.name}</h1>
+                                <div class="flex items-baseline gap-3 pt-1">
+                                    <span class="text-3xl font-extrabold text-brand-red">৳${product.price}</span>
+                                    ${product.discountAmount > 0 ? `<span class="text-lg text-stone-400 line-through">৳${product.regularPrice}</span>` : ''}
+                                </div>
+                            </div>
+
+                            <p class="text-stone-600 text-sm font-light leading-relaxed">${product.fullDescription}</p>
+
+                            <!-- Highlights -->
+                            <div class="p-4 bg-stone-50 rounded-2xl border border-stone-200 space-y-2">
+                                <h4 class="font-bold text-xs uppercase text-stone-700 tracking-wider">পণ্যটির বিশেষ বৈশিষ্ট্য সমূহ:</h4>
+                                <ul class="space-y-1.5 text-xs text-stone-600 font-medium">
+                                    ${product.highlights.map(h => `<li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-red"></i> ${h}</li>`).join('')}
+                                </ul>
+                            </div>
+
+                            <!-- Storage Info -->
+                            <div class="text-xs text-stone-500 font-light bg-amber-50/60 p-3 rounded-xl border border-amber-200/60">
+                                <strong>সংরক্ষণ নির্দেশাবলী:</strong> ${product.storageInstructions}
+                            </div>
+
+                            <!-- Actions -->
+                            <div class="space-y-3 pt-2">
+                                <div class="flex items-center gap-4">
+                                    <span class="text-xs font-bold text-stone-600">পরিমাণ:</span>
+                                    <div class="flex items-center border border-stone-300 rounded-lg bg-stone-50">
+                                        <button onclick="adjustDetailQty(-1)" class="px-3 py-1.5 font-bold hover:bg-stone-200 text-stone-700">-</button>
+                                        <input type="number" id="detail-qty-input" value="1" min="1" readonly class="w-12 text-center text-xs font-bold bg-transparent">
+                                        <button onclick="adjustDetailQty(1)" class="px-3 py-1.5 font-bold hover:bg-stone-200 text-stone-700">+</button>
+                                    </div>
+                                </div>
+                                <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                                    <button onclick="addDetailToCart('${product.id}')" class="flex-1 py-3.5 rounded-xl bg-stone-900 hover:bg-stone-800 text-white font-bold text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2">
+                                        <i data-lucide="shopping-bag" class="w-4 h-4"></i> কার্টে যোগ করুন
+                                    </button>
+                                    <button onclick="executeDetailBuyNow('${product.id}')" class="flex-1 py-3.5 rounded-xl bg-brand-red hover:bg-brand-chili text-white font-bold text-xs uppercase tracking-wider shadow-md transition-all flex items-center justify-center gap-2">
+                                        এখনই কিনুন <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recommended Products Section -->
+                    <div class="pt-12 border-t border-stone-200/80 space-y-8">
+                        <h3 class="text-2xl font-extrabold text-stone-900">অন্যান্য মসলা সমূহ</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                            ${recommendedProducts.map(rec => `
+                                <div class="bg-stone-50 rounded-2xl overflow-hidden border border-stone-200 flex flex-col justify-between hover:shadow-md transition-all h-full">
+                                    <div class="relative overflow-hidden aspect-square bg-stone-200 cursor-pointer" onclick="navigateToRoute('/products/${rec.slug}')">
+                                        <img src="${rec.images[0]}" alt="${rec.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/90 text-stone-800 text-[11px] font-bold shadow-sm">${rec.weight}</span>
+                                    </div>
+                                    <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+                                        <div class="space-y-2">
+                                            <h4 class="text-sm font-bold text-stone-900 hover:text-brand-red transition-colors cursor-pointer" onclick="navigateToRoute('/products/${rec.slug}')">${rec.name}</h4>
+                                            <p class="text-xs text-stone-500 font-light line-clamp-2 leading-relaxed">${rec.shortDescription}</p>
+                                        </div>
+                                        <div class="space-y-3 pt-2 border-t border-stone-200/80">
+                                            <div class="flex items-center justify-between">
+                                                <span class="text-lg font-extrabold text-brand-red">৳${rec.price}</span>
+                                                <button onclick="addToCart('${rec.id}')" class="px-3 py-1.5 rounded bg-brand-red text-white text-xs font-bold">কার্টে রাখুন</button>
+                                            </div>
+                                            <button onclick="executeBuyNow('${rec.id}')" class="w-full py-2.5 rounded-lg bg-brand-red hover:bg-brand-chili text-white text-xs font-bold shadow-sm transition-colors">অর্ডার</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                </div>
+            `;
+            lucide.createIcons();
+        }
+
+        // Detail Page Interceptors
+        function changeDetailMainImage(src) {
+            document.getElementById('p-main-img').src = src;
+        }
+
+        function adjustDetailQty(delta) {
+            const input = document.getElementById('detail-qty-input');
+            let val = parseInt(input.value) + delta;
+            if (val < 1) val = 1;
+            input.value = val;
+        }
+
+        function addDetailToCart(productId) {
+            const qty = parseInt(document.getElementById('detail-qty-input').value) || 1;
+            addToCart(productId, qty, true);
+        }
+
+        function executeDetailBuyNow(productId) {
+            const qty = parseInt(document.getElementById('detail-qty-input').value) || 1;
+            addToCart(productId, qty, false);
+            proceedToCheckout();
+        }
+
+        function executeBuyNow(productId) {
+            addToCart(productId, 1, false);
+            proceedToCheckout();
+        }
+
+        // CHECKOUT & CALCULATIONS ENGINE
+        function proceedToCheckout() {
+            toggleCartDrawer(false);
+            if (shoppingCart.length === 0) {
+                showToastNotification("আপনার কার্ট খালি!", "error");
+                return;
+            }
+            renderCheckoutSummaryProducts();
+            calculateOrderTotals();
+            toggleCheckoutModal(true);
+        }
+
+        function renderCheckoutSummaryProducts() {
+            const container = document.getElementById('checkout-products-summary');
+            container.innerHTML = shoppingCart.map(item => `
+                <div class="flex justify-between items-center py-2 text-xs">
+                    <div>
+                        <span class="font-bold text-stone-800">${item.name}</span>
+                        <span class="text-stone-500"> × ${item.quantity}</span>
+                    </div>
+                    <span class="font-bold text-stone-900">৳${item.price * item.quantity}</span>
+                </div>
+            `).join('');
+        }
+
+        function calculateOrderTotals() {
+            const subtotal = shoppingCart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            const deliveryLocation = document.querySelector('input[name="deliveryLocation"]:checked')?.value || 'Brahmanbaria';
+            const shippingCharge = (deliveryLocation === 'Brahmanbaria') ? 70 : 130;
+            const totalOrderValue = subtotal + shippingCharge;
+
+            document.getElementById('summary-subtotal').textContent = `৳${subtotal}`;
+            document.getElementById('summary-shipping').textContent = `৳${shippingCharge}`;
+            document.getElementById('summary-total').textContent = `৳${totalOrderValue}`;
+            document.getElementById('summary-advance').textContent = `৳${shippingCharge}`;
+            document.getElementById('summary-cod').textContent = `৳${subtotal}`;
+        }
+
+        function toggleCheckoutModal(open) {
+            const modal = document.getElementById('checkout-modal');
+            const container = document.getElementById('checkout-modal-container');
+            if (open) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                setTimeout(() => container.classList.remove('scale-95', 'opacity-0'), 50);
+            } else {
+                container.classList.add('scale-95', 'opacity-0');
+                setTimeout(() => {
+                    modal.classList.add('hidden');
+                    modal.classList.remove('flex');
+                }, 300);
+            }
+        }
+
+        // ORDER FORM SUBMISSION & AUTOMATION DISPATCH
+        document.getElementById('checkout-form').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            if (!validateCheckoutInputs()) return;
+
+            setCheckoutLoading(true);
+
+            // Generate Order ID (GHR-2026-XXXX)
+            const orderId = `GHR-2026-${Math.floor(1000 + Math.random() * 9000)}`;
+            const dateStr = new Date().toLocaleString('en-US', { timeZone: 'Asia/Dhaka' });
+
+            const subtotal = shoppingCart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            const deliveryLocation = document.querySelector('input[name="deliveryLocation"]:checked').value;
+            const shippingCharge = (deliveryLocation === 'Brahmanbaria') ? 70 : 130;
+            const totalOrderValue = subtotal + shippingCharge;
+
+            const productSummaryString = shoppingCart.map(i => `${i.name} (×${i.quantity})`).join(', ');
+
+            const payload = {
+                orderId: orderId,
+                orderDate: dateStr,
+                customerName: document.getElementById('cust-name').value.trim(),
+                phoneNumber: document.getElementById('cust-phone').value.trim(),
+                completeAddress: document.getElementById('cust-address').value.trim(),
+                district: document.getElementById('cust-district').value.trim(),
+                upazila: document.getElementById('cust-upazila').value.trim(),
+                products: productSummaryString,
+                subtotal: subtotal,
+                deliveryLocation: deliveryLocation === 'Brahmanbaria' ? 'ব্রাহ্মণবাড়িয়ার ভেতরে' : 'ব্রাহ্মণবাড়িয়ার বাইরে',
+                deliveryCharge: shippingCharge,
+                totalOrderValue: totalOrderValue,
+                advancePayment: shippingCharge,
+                codAmount: subtotal,
+                customerNote: document.getElementById('cust-note').value.trim() || 'N/A'
+            };
+
+            try {
+                // Execute Pipeline concurrently
+                await Promise.all([
+                    postToGoogleAppsScript(payload),
+                    postToTelegramBot(payload)
+                ]);
+
+                showToastNotification(`অর্ডার সফল হয়েছে! আপনার অর্ডার আইডি: ${orderId}`, "success");
+                clearCart();
+                toggleCheckoutModal(false);
+                document.getElementById('checkout-form').reset();
+            } catch (err) {
+                console.error(err);
+                showToastNotification("অর্ডার সাবমিট করতে সমস্যা হয়েছে। আবার চেষ্টা করুন।", "error");
+            } finally {
+                setCheckoutLoading(false);
+            }
+        });
+
+        function validateCheckoutInputs() {
+            let valid = true;
+            const name = document.getElementById('cust-name');
+            const phone = document.getElementById('cust-phone');
+            const address = document.getElementById('cust-address');
+            const district = document.getElementById('cust-district');
+            const upazila = document.getElementById('cust-upazila');
+
+            const setErr = (elem, msg) => {
+                valid = false;
+                elem.classList.add('border-red-500');
+                const p = elem.closest('div').querySelector('.error-msg');
+                if (p) { p.textContent = msg; p.classList.remove('hidden'); }
+            };
+
+            const clearErr = (elem) => {
+                elem.classList.remove('border-red-500');
+                const p = elem.closest('div').querySelector('.error-msg');
+                if (p) p.classList.add('hidden');
+            };
+
+            if (!name.value.trim()) setErr(name, "অনুগ্রহ করে আপনার নাম লিখুন।"); else clearErr(name);
+
+            const bdPhoneRegex = /^(?:\+88)?01[3-9]\d{8}$/;
+            if (!bdPhoneRegex.test(phone.value.trim())) setErr(phone, "সঠিক ১১-ডিজিটের মোবাইল নম্বর প্রদান করুন।"); else clearErr(phone);
+
+            if (address.value.trim().length < 8) setErr(address, "সম্পূর্ণ ডেলিভারি ঠিকানা লিখুন।"); else clearErr(address);
+            if (!district.value.trim()) setErr(district, "আপনার জেলা উল্লেখ করুন।"); else clearErr(district);
+            if (!upazila.value.trim()) setErr(upazila, "আপনার উপজেলা/থানা উল্লেখ করুন।"); else clearErr(upazila);
+
+            return valid;
+        }
+
+        function setCheckoutLoading(loading) {
+            const btn = document.getElementById('submit-order-btn');
+            const txt = document.getElementById('btn-text');
+            const spinner = document.getElementById('btn-spinner');
+
+            if (loading) {
+                btn.disabled = true;
+                txt.textContent = "অর্ডার প্রসেস হচ্ছে...";
+                spinner.classList.remove('hidden');
+            } else {
+                btn.disabled = false;
+                txt.textContent = "অর্ডার নিশ্চিত করুন";
+                spinner.classList.add('hidden');
+            }
+        }
+
+        // EXTERNAL AUTOMATION DISPATCHERS
+        async function postToGoogleAppsScript(data) {
+            if (!APP_CONFIG.GOOGLE_SCRIPT_URL || APP_CONFIG.GOOGLE_SCRIPT_URL.includes("YOUR_")) {
+                console.warn("Google Apps Script Endpoint unconfigured. Bypassing submission.");
+                return true;
+            }
+            const queryStr = new URLSearchParams(data).toString();
+            return fetch(`${APP_CONFIG.GOOGLE_SCRIPT_URL}?${queryStr}`, { method: 'POST', mode: 'no-cors' });
+        }
+
+        async function postToTelegramBot(data) {
+            if (!APP_CONFIG.TELEGRAM_BOT_TOKEN || APP_CONFIG.TELEGRAM_BOT_TOKEN.includes("YOUR_")) {
+                console.warn("Telegram Bot Endpoint unconfigured. Bypassing dispatch.");
+                return true;
+            }
+
+            const tgMessage = encodeURIComponent(
+`🛒 *নতুন GHRANAJ অর্ডার*
+━━━━━━━━━━━━━━
+🆔 *Order ID:* ${data.orderId}
+👤 *Customer:* ${data.customerName}
+📱 *Mobile:* ${data.phoneNumber}
+📍 *Location:* ${data.upazila}, ${data.district}
+🏠 *Address:* ${data.completeAddress}
+━━━━━━━━━━━━━━
+🛍️ *Products:*
+${data.products}
+━━━━━━━━━━━━━━
+💰 *Subtotal:* ৳${data.subtotal}
+🚚 *Delivery Charge:* ৳${data.deliveryCharge} (${data.deliveryLocation})
+💵 *Advance Required:* ৳${data.advancePayment} (Delivery Charge Only)
+💰 *COD Amount:* ৳${data.codAmount}
+📝 *Note:* ${data.customerNote}
+🕐 *Time:* ${data.orderDate}`
+            );
+
+            const tgUrl = `https://api.telegram.org/bot${APP_CONFIG.TELEGRAM_BOT_TOKEN}/sendMessage?chat_id=${APP_CONFIG.TELEGRAM_CHAT_ID}&text=${tgMessage}&parse_mode=Markdown`;
+            const res = await fetch(tgUrl);
+            if (!res.ok) throw new Error("Telegram API Error Response");
+            return true;
+        }
+
+        // TOAST NOTIFIER SYSTEM
+        function showToastNotification(msg, type = "success") {
+            const manager = document.getElementById('toast-manager');
+            const toast = document.createElement('div');
+            toast.className = `p-4 rounded-xl shadow-xl border text-xs font-bold flex items-center gap-3 transform translate-y-4 opacity-0 transition-all duration-300 pointer-events-auto min-w-[280px] ${
+                type === 'success' ? 'bg-stone-900 border-emerald-500 text-emerald-400' : 'bg-red-950 border-red-500 text-red-200'
+            }`;
+            toast.innerHTML = `
+                <i data-lucide="${type==='success'?'check-circle':'alert-circle'}" class="w-5 h-5 flex-shrink-0"></i>
+                <span>${msg}</span>
+            `;
+            manager.appendChild(toast);
+            lucide.createIcons();
+
+            setTimeout(() => toast.classList.remove('translate-y-4', 'opacity-0'), 50);
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-[-4px]');
+                setTimeout(() => toast.remove(), 300);
+            }, 4000);
+        }
+
+        // GENERAL UTILITY INTERCEPTORS
+        function handleHeaderOrderBtn() {
+            if (shoppingCart.length > 0) {
+                proceedToCheckout();
+            } else {
+                handleNavScroll(null, 'combo-section');
+            }
+        }
+
+        function handleNavScroll(e, sectionId) {
+            if (e) e.preventDefault();
+            const viewport = document.getElementById('app-viewport');
+            if (!document.getElementById(sectionId)) {
+                navigateToRoute('/');
+                setTimeout(() => scrollToSection(sectionId), 100);
+            } else {
+                scrollToSection(sectionId);
+            }
+        }
+
+        function scrollToSection(sectionId) {
+            const elem = document.getElementById(sectionId);
+            if (elem) {
+                const headerOffset = 80;
+                const elementPosition = elem.getBoundingClientRect().top;
+                const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+                window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+            }
+        }
+
+        function toggleMobileMenu(open) {
+            const menu = document.getElementById('mobile-menu');
+            if (open) menu.classList.remove('hidden'); else menu.classList.add('hidden');
+        }
+
+        function toggleFaqAccordion(btn) {
+            const content = btn.nextElementSibling;
+            const icon = btn.querySelector('[data-lucide="chevron-down"]');
+            
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                if (icon) icon.style.transform = 'rotate(180deg)';
+            } else {
+                content.classList.add('hidden');
+                if (icon) icon.style.transform = 'rotate(0deg)';
+            }
+        }
+
+        // INITIALIZATION
+        document.addEventListener('DOMContentLoaded', () => {
+            updateCartUI();
+            navigateToRoute(window.location.pathname);
+
+            document.getElementById('mobile-menu-open').addEventListener('click', () => toggleMobileMenu(true));
+            document.getElementById('mobile-menu-close').addEventListener('click', () => toggleMobileMenu(false));
+        });
+    </script>
+</body>
+</html>
